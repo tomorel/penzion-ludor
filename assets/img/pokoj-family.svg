@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-label="Rodinný pokoj s vlastní koupelnou">
+  <rect width="640" height="400" fill="#ffe7d9"/>
+  <rect x="70" y="165" width="500" height="140" rx="20" fill="#ff7a2f"/>
+  <rect x="95" y="120" width="210" height="45" rx="10" fill="#fff3ec"/>
+  <rect x="335" y="120" width="210" height="45" rx="10" fill="#fff3ec"/>
+  <text x="320" y="350" text-anchor="middle" fill="#8a2d10" font-family="Inter, Arial" font-size="24" font-weight="700">Rodinný pokoj s vlastní koupelnou</text>
+</svg>
